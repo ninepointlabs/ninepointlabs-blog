@@ -7,7 +7,72 @@
 <language>en</language>
 <atom:link href="https://blog.ninepointlabs.com/feed.xml" rel="self" type="application/rss+xml"/>
 <generator>folderblog 0.2.11</generator>
-<lastBuildDate>Fri, 27 Nov 2026 16:27:19 -0600</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 09:33:22 -0600</lastBuildDate>
+<item>
+<title>Comms 0.2: quick lines that fit the moment, and a Combat row</title>
+<link>https://blog.ninepointlabs.com/2026/11/comms-0-2/</link>
+<guid isPermaLink="true">https://blog.ninepointlabs.com/2026/11/comms-0-2/</guid>
+<pubDate>Sat, 28 Nov 2026 09:33:22 -0600</pubDate>
+<dc:creator>Tim</dc:creator>
+<category>Comms</category>
+<category>World of Warcraft</category>
+<category>WoW Forever</category>
+<category>Addons</category>
+<category>Gaming</category>
+<description><![CDATA[<p><a href="https://github.com/ninepointlabs/comms">Comms</a>, the free text chat addon for WoW Forever, got its first big update. Version <strong>0.2.0</strong> gives the quick-bar a set of lines for each situation and adds a Combat row, and <strong>0.2.1</strong>, out a few hours later, makes that Combat row optional.</p>
+]]></description>
+<content:encoded><![CDATA[<p><a href="https://github.com/ninepointlabs/comms">Comms</a>, the free text chat addon for WoW Forever, got its first big update. Version <strong>0.2.0</strong> gives the quick-bar a set of lines for each situation and adds a Combat row, and <strong>0.2.1</strong>, out a few hours later, makes that Combat row optional.</p>
+<h2 id="quick-lines-that-match-where-you-are">Quick lines that match where you are</h2>
+<p>Instead of one set of ten quick lines, there are now three, each with its own editable lines (up to 10):</p>
+<ul>
+<li><strong>Open World</strong>: hi, wave, ty, group?, inv, brb, LFG and friends.</li>
+<li><strong>Party / Dungeon</strong>: ready, omw, quest?, wait, back, gg.</li>
+<li><strong>Raid / BG</strong>: inc, help, clear, omw, ready.</li>
+</ul>
+<p>The bar switches set on its own when you join a group or enter a dungeon, raid, battleground or arena. It never switches in combat: a change mid-fight waits until the fight ends. You can also click the set tab on the bar (right-click goes back to automatic), type <code>/comms set world</code>, <code>party</code>, <code>raid</code> or <code>auto</code>, or edit each set in <code>/comms quick</code>, which now has a tab per set.</p>
+<h2 id="a-combat-row">A Combat row</h2>
+<p>A second row holds the lines you need while things are going wrong: oom, inc, peel me, pulling, heal me (up to 10). It never swaps or moves in combat, and it stays on screen even with “Hide the quick-bar in combat” turned on. New key bindings, Combat line 1-5, fire it.</p>
+<p>In 0.2.1 the row is optional. It’s still on by default. Turn it off, or show it only in groups, in Settings under Quick lines, or type <code>/comms combat on</code> or <code>/comms combat off</code>. Plain <code>/comms combat</code> tells you its state and toggles it. While the row is hidden, the Combat line keys do nothing at all.</p>
+<h2 id="upgrading">Upgrading</h2>
+<p>Your Quick line 1-10 key bindings keep working and now fire the active set. If you had edited your ten quick lines, they become your Open World and Party / Dungeon sets; if not, you get the new defaults. Settings move over by themselves. 0.2.0 also fixes “Hide the quick-bar in combat” at the very start of a fight.</p>
+<p>Comms still steps back in dungeons, raids and battlegrounds: every quick line, Combat row included, goes into the chat box for you to press Enter.</p>
+<h2 id="get-it">Get it</h2>
+<p>With <a href="https://omaforge.myazerothlife.com/">OmaForge</a> on Linux:</p>
+<pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">omaforge</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> update</span>
+</span></code></pre>
+<p>or <code>omaforge install -c forever github:ninepointlabs/comms</code> for a fresh install. By hand, unzip <code>Comms-v0.2.1.zip</code> from the <a href="https://github.com/ninepointlabs/comms/releases/tag/v0.2.1">v0.2.1 release</a> into <code>_forever_/Interface/AddOns/</code> (replacing the old <code>Comms</code> folder), then <code>/reload</code> and <code>/comms</code>. It’s for WoW Forever only. This Comms is by Nine Point Labs and isn’t related to Forever Comms Voice, Guild Comms, Group Comms or Quick Comms. It’s an unofficial fan project, not affiliated with or endorsed by Blizzard. Questions go to help@ninepointlabs.com.</p>
+]]></content:encoded>
+</item>
+<item>
+<title>The Terminal List 0.2: Past groups</title>
+<link>https://blog.ninepointlabs.com/2026/11/the-terminal-list-0-2/</link>
+<guid isPermaLink="true">https://blog.ninepointlabs.com/2026/11/the-terminal-list-0-2/</guid>
+<pubDate>Sat, 28 Nov 2026 09:33:22 -0600</pubDate>
+<dc:creator>Tim</dc:creator>
+<category>The Terminal List</category>
+<category>World of Warcraft</category>
+<category>WoW Forever</category>
+<category>Addons</category>
+<category>Gaming</category>
+<description><![CDATA[<p><a href="https://ttl.myazerothlife.com/">The Terminal List</a>, the free watch list addon for WoW Forever, now remembers everyone you group with. Version <strong>0.2.0</strong> adds <strong>Past groups</strong>, so you can right-click someone and see every time you played together, and what dungeon it was. The code is <a href="https://github.com/ninepointlabs/the-terminal-list">on GitHub</a>.</p>
+]]></description>
+<content:encoded><![CDATA[<p><a href="https://ttl.myazerothlife.com/">The Terminal List</a>, the free watch list addon for WoW Forever, now remembers everyone you group with. Version <strong>0.2.0</strong> adds <strong>Past groups</strong>, so you can right-click someone and see every time you played together, and what dungeon it was. The code is <a href="https://github.com/ninepointlabs/the-terminal-list">on GitHub</a>.</p>
+<h2 id="how-many-times-and-where">How many times, and where</h2>
+<ul>
+<li><strong>A number badge</strong> on nameplates and the target frame shows how many times you’ve grouped with someone. People on neither list get the number alone, and the Good Folk get their heart and the number side by side. Players on The Terminal List keep just the crosshair, unless you turn on the optional “…also beside The Terminal List’s crosshair” toggle in Settings under Recognition.</li>
+<li><strong>The tooltip</strong> says “Grouped together N times” with the last date, zone and dungeon.</li>
+<li><strong>Group history:</strong> right-click a portrait or a name in chat and choose <strong>Group history</strong>, or type <code>/tlist groups</code> and a name, to open the <strong>Past groups</strong> view. It lists every time you grouped, with the dungeon or instance, and the quests when the game lets the addon read them.</li>
+</ul>
+<h2 id="what-counts-as-a-group">What counts as a group</h2>
+<p>Seeing someone again within 15 minutes on the same character, after a disconnect, a <code>/reload</code> or a quick re-invite, counts as the same group, not a new one. Battleground and arena groups aren’t recorded. Grouping never adds anyone to The Terminal List or the Good Folk.</p>
+<p>It starts counting from this version on and can’t see groups from before you installed it. Your lists and settings stay exactly as they were.</p>
+<h2 id="get-it">Get it</h2>
+<p>With <a href="https://omaforge.myazerothlife.com/">OmaForge</a>:</p>
+<pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">omaforge</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> update<span class="hl-variable hl-parameter hl-option hl-shell"><span class="hl-punctuation hl-definition hl-parameter hl-shell"> -</span>c</span> forever</span>
+</span></code></pre>
+<p>or <code>omaforge install -c forever github:ninepointlabs/the-terminal-list</code> for a fresh install. By hand, unzip <code>TheTerminalList-v0.2.0.zip</code> from the <a href="https://github.com/ninepointlabs/the-terminal-list/releases/tag/v0.2.0">v0.2.0 release</a> into <code>_forever_/Interface/AddOns/</code>, then <code>/reload</code> and <code>/tlist</code>. It’s for WoW Forever only and is an unofficial fan project, not affiliated with or endorsed by Blizzard. Questions go to help@ninepointlabs.com.</p>
+]]></content:encoded>
+</item>
 <item>
 <title>Persistwise Desktop 0.1.3: save whole forum threads and choose your archive folder</title>
 <link>https://blog.ninepointlabs.com/2026/11/persistwise-desktop-0-1-3/</link>
@@ -684,79 +749,6 @@
 <li><strong>With autonomix-cli:</strong> <code>autonomix-cli add https://github.com/ninepointlabs/omaforge</code></li>
 </ul>
 <p>The packages are on the <a href="https://github.com/ninepointlabs/omaforge/releases/tag/v0.2.9">v0.2.9 release</a>, and the source is <a href="https://github.com/ninepointlabs/omaforge">on GitHub</a>.</p>
-]]></content:encoded>
-</item>
-<item>
-<title>Bahá’í Reader 0.1.8: a Today view for the Badí‘ day</title>
-<link>https://blog.ninepointlabs.com/2026/11/bahai-reader-0-1-8/</link>
-<guid isPermaLink="true">https://blog.ninepointlabs.com/2026/11/bahai-reader-0-1-8/</guid>
-<pubDate>Mon, 2 Nov 2026 09:35:35 -0600</pubDate>
-<dc:creator>Tim</dc:creator>
-<category>bahai-reader</category>
-<category>Bahá’í</category>
-<category>Linux</category>
-<category>GTK</category>
-<category>Omarchy</category>
-<description><![CDATA[<p><a href="https://bahaireader.org/">Bahá’í Reader</a>, the offline prayer book and Writings reader for Linux, now has a place to start the day. Version <strong>0.1.8</strong> adds a <strong>Today</strong> view that gathers the Badí‘ date, the sun, your obligatory prayer, the next Feast and Holy Day, the Fast and the passage of the day on one page. Everything is worked out on your machine; nothing is looked up online.</p>
-]]></description>
-<content:encoded><![CDATA[<p><a href="https://bahaireader.org/">Bahá’í Reader</a>, the offline prayer book and Writings reader for Linux, now has a place to start the day. Version <strong>0.1.8</strong> adds a <strong>Today</strong> view that gathers the Badí‘ date, the sun, your obligatory prayer, the next Feast and Holy Day, the Fast and the passage of the day on one page. Everything is worked out on your machine; nothing is looked up online.</p>
-<h2 id="today">Today</h2>
-<p>Today is the new first entry in the sidebar. It shows the Badí‘ date, sunrise, noon and sunset, when your obligatory prayer falls, the next Feast and Holy Day, the Fast, and the passage of the day as a card. In the sidebar it also lists the next twelve months and this year’s months.</p>
-<p>New installs open on Today. If you already use the app, it keeps your place. <strong>Ctrl+T</strong> and the Today button now open this view instead of jumping straight to the passage of the day, which lives on the page as a card.</p>
-<p>Badí‘ dates come from the Universal House of Justice’s table for 172 to 221 B.E. Past that, the app says the dates haven’t been published yet rather than guessing.</p>
-<h2 id="location-kept-on-your-machine">Location, kept on your machine</h2>
-<p>Sun times need a place. Type a city and it’s found offline in a bundled GeoNames list, or enter coordinates yourself. Your location is never detected and never sent anywhere.</p>
-<p>Where days and nights vary greatly, <strong>Clock times</strong> lets you enter the hours your National Spiritual Assembly uses, and those replace the sun. The app has no clock times of its own.</p>
-<h2 id="obligatory-prayer-the-counter-and-the-fast">Obligatory prayer, the counter and the Fast</h2>
-<ul>
-<li><strong>Prayer times and Said today:</strong> the times come from the bundled texts, and you can mark the prayer as said. For the Long Obligatory Prayer you choose which twenty-four hours count, because no text says and no ruling has been made. Sunset to sunset is the default.</li>
-<li><strong>Alláh-u-Abhá counter</strong> (Ctrl+Shift+A), shown with Kitáb-i-Aqdas ¶18.</li>
-<li><strong>The Fast:</strong> the day, the fasting hours, and an optional private Fasted today check.</li>
-</ul>
-<h2 id="reminders-off-until-you-want-them">Reminders, off until you want them</h2>
-<p>Reminders cover the obligatory prayer, Feasts, Holy Days and the Fast. They’re all off by default. If you turn them on, you can also opt in to keep them running when the window is closed.</p>
-<h2 id="a-tidier-header">A tidier header</h2>
-<p>The Aa menu now holds only reading settings. Languages &amp; offline libraries and About moved to a new <strong>⋮</strong> menu, alongside Location &amp; reminders and Keyboard shortcuts. F1 still opens About.</p>
-<h2 id="get-it">Get it</h2>
-<pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> add https://github.com/ninepointlabs/bahai-reader</span>
-<span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> install bahai-reader</span>
-<span class="hl-comment hl-line hl-number-sign hl-shell"><span class="hl-punctuation hl-definition hl-comment hl-begin hl-shell">#</span></span><span class="hl-comment hl-line hl-number-sign hl-shell"> or, if you already track it:</span><span class="hl-comment hl-line hl-number-sign hl-shell">
-</span><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> update</span>
-</span></code></pre>
-<p>The <code>.deb</code>, <code>.rpm</code>, <code>.pkg.tar.zst</code>, AppImage and Flatpak are on the <a href="https://github.com/ninepointlabs/bahai-reader/releases/tag/v0.1.8">v0.1.8 release</a>, and the source is <a href="https://github.com/ninepointlabs/bahai-reader">on GitHub</a>. This is an independent community app; the texts keep their own attribution in <code>DATA-NOTICE.md</code>.</p>
-]]></content:encoded>
-</item>
-<item>
-<title>Sunsetting Rune, and why I&#39;m writing in WordCraft now</title>
-<link>https://blog.ninepointlabs.com/2026/10/sunsetting-rune/</link>
-<guid isPermaLink="true">https://blog.ninepointlabs.com/2026/10/sunsetting-rune/</guid>
-<pubDate>Thu, 29 Oct 2026 13:52:24 -0500</pubDate>
-<dc:creator>Tim</dc:creator>
-<category>Rune</category>
-<category>WordCraft</category>
-<category>open source</category>
-<category>Omarchy</category>
-<category>Linux</category>
-<description><![CDATA[<p>Rune is archived. WordCraft does what Rune set out to do and more, it’s open source, and it runs on Linux, so I’d rather point you there than compete with it.</p>
-]]></description>
-<content:encoded><![CDATA[<p>Earlier this month I started building <strong><a href="https://github.com/ninepointlabs/rune">Rune</a></strong>, a word processor for Linux and Omarchy with AI built right into the writing surface. Today I’m archiving it, and I’d like to tell you why.</p>
-<!--more-->
-<h2 id="why-i-built-rune">Why I built Rune</h2>
-<p>Word processors on Linux felt like a choice between heavyweight ports and plain text editors pretending to be word processors. And every one of them treated AI as a sidebar plugin. I wanted the opposite: a fast, native app where the model is part of the page, where you can ask it to fix a paragraph and the fix lands right in your document as one undo step.</p>
-<p>Rune got further than I expected. It went from an idea to version 0.8.7 in about two weeks, with packages for Arch, Debian and Fedora, an AppImage for most other distros, headers and footers, tables, and sign-in for ChatGPT and OpenRouter.</p>
-<h2 id="what-i-learned">What I learned</h2>
-<p>Quite a lot, honestly. Rune started on LibreOfficeKit and ended up as a single Qt process that reads and writes ODF itself, because the first design had a performance ceiling I couldn’t get past. Along the way I learned to test real files instead of trusting documentation. That habit caught a bug in Qt’s own ODF writer, where a table right after a list silently disappeared when LibreOffice opened the file. By the end, Rune was checked by 504 automated tests. I’ll carry that way of working into everything I build next.</p>
-<h2 id="then-i-found-wordcraft">Then I found WordCraft</h2>
-<p>Recently I came across <strong><a href="https://getartcraft.com/apps/wordcraft">WordCraft</a></strong>, a fast, open-source word processor written in Rust by the ArtCraft team. I tried it, and it’s really good.</p>
-<p>It does what Rune set out to do, and more. It has a ribbon and styles, works with .docx natively along with .odt, Markdown and more, exports PDF, and has track changes and comments, offline spelling and grammar, footnotes, a table of contents, and citations in APA, MLA, Chicago and IEEE. It runs on Linux as a Flatpak, plus macOS, Windows, FreeBSD and the web.</p>
-<p>The part that really got me is how it treats AI. Its commands are available through a command-line tool, a JSON control channel and an MCP server, so AI assistants can work inside your documents. That’s the idea I was chasing with Rune, done in a more open way: you bring whichever assistant you like.</p>
-<p>It’s still in development, but it’s already well past where Rune is.</p>
-<h2 id="why-archive-instead-of-compete">Why archive instead of compete</h2>
-<p>I could keep going. But I’m one person, word processors are a lot of work to maintain, and the world doesn’t need two small open-source editors chasing the same idea when one of them is already further along. I’d rather spend my time on things only Nine Point Labs can build, and send you to the better tool.</p>
-<p>So Rune is archived. The code stays up under the MIT license, along with the existing releases, if you’d like to learn from it or fork it. The README now points to WordCraft.</p>
-<h2 id="give-wordcraft-a-try">Give WordCraft a try</h2>
-<p>If you write on Linux, or anywhere really, please give <strong><a href="https://getartcraft.com/apps/wordcraft">WordCraft</a></strong> a try. The source is on <strong><a href="https://github.com/storytold/wordcraft">GitHub</a></strong> if you’d like to dig in or help out.</p>
-<p>Thank you to everyone who tried Rune or sent a kind word about it. It meant a lot.</p>
 ]]></content:encoded>
 </item>
 </channel>
