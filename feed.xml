@@ -7,7 +7,39 @@
 <language>en</language>
 <atom:link href="https://blog.ninepointlabs.com/feed.xml" rel="self" type="application/rss+xml"/>
 <generator>folderblog 0.2.11</generator>
-<lastBuildDate>Sat, 28 Nov 2026 09:33:22 -0600</lastBuildDate>
+<lastBuildDate>Sun, 6 Dec 2026 16:28:32 -0600</lastBuildDate>
+<item>
+<title>Gunnar&#39;s Addon: a supply sergeant for Hunters in WoW Forever</title>
+<link>https://blog.ninepointlabs.com/2026/12/gunnars-addon/</link>
+<guid isPermaLink="true">https://blog.ninepointlabs.com/2026/12/gunnars-addon/</guid>
+<pubDate>Sun, 6 Dec 2026 16:28:32 -0600</pubDate>
+<dc:creator>Tim</dc:creator>
+<category>Gunnar&#39;s Addon</category>
+<category>World of Warcraft</category>
+<category>WoW Forever</category>
+<category>Hunter</category>
+<category>Addons</category>
+<category>Gaming</category>
+<description><![CDATA[<p><a href="https://github.com/ninepointlabs/gunnars-addon">Gunnar’s Addon</a> is a new, free addon for World of Warcraft: Forever that looks after a Hunter’s supplies. It’s built for a solo Hunter questing far from town, so that running out of ammo, pet food or bag space never ends a session early. Version <strong>0.1.0</strong> is out, the first release. It’s named for Gunnar Hartmane, a Dwarf Hunter out of Coldridge Valley, and it joins Tazu’s, Andric’s, Parzelle’s and Tristan’s addons in the family.</p>
+]]></description>
+<content:encoded><![CDATA[<p><a href="https://github.com/ninepointlabs/gunnars-addon">Gunnar’s Addon</a> is a new, free addon for World of Warcraft: Forever that looks after a Hunter’s supplies. It’s built for a solo Hunter questing far from town, so that running out of ammo, pet food or bag space never ends a session early. Version <strong>0.1.0</strong> is out, the first release. It’s named for Gunnar Hartmane, a Dwarf Hunter out of Coldridge Valley, and it joins Tazu’s, Andric’s, Parzelle’s and Tristan’s addons in the family.</p>
+<h2 id="what-it-does">What it does</h2>
+<ul>
+<li><strong>Ammo warnings:</strong> shots left, plus an estimate of how many minutes of combat your ammo lasts, learned from your own fights. You set the thresholds. It also warns about the wrong ammo for your weapon, no ammo equipped, and the wrong kind of quiver or pouch.</li>
+<li><strong>Restock card at merchants:</strong> when you talk to a vendor, a small card lists the ammo and pet food they sell, with a suggested amount. One-click Buy buttons are there if you want them, and they’re off by default.</li>
+<li><strong>Pet food helper:</strong> happiness and loyalty warnings, a feed order that uses food you can’t eat first and keeps your buff food for you, a low-food warning, and a Feed Pet button.</li>
+<li><strong>Item protection:</strong> ammo, quivers, pouches and pet food are marked as protected, and you can lock other items with <code>/gunnar protect</code>. Deleting one asks first, and selling one offers Buy back right away.</li>
+<li><strong>Needs attention:</strong> one small on-screen panel that gathers all of the above, so a glance tells you what to fix before the next pull.</li>
+</ul>
+<h2 id="what-it-cant-do">What it can’t do</h2>
+<p>Forever limits what addons can see. There’s no combat log for addons, so Gunnar’s Addon can’t count shots. Instead it compares your ammo before and after each fight. Pet happiness only comes in three steps, and an addon can’t block a sale or a delete, which is why it asks first and offers Buy back instead. The full list is in <a href="https://github.com/ninepointlabs/gunnars-addon/blob/main/docs/API-CHECK.md">docs/API-CHECK.md</a>. It hasn’t been tested in game yet, so reports are welcome.</p>
+<h2 id="get-it">Get it</h2>
+<p>On Linux, <a href="https://omaforge.myazerothlife.com/">OmaForge</a> installs it and keeps it updated:</p>
+<pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">omaforge</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> install<span class="hl-variable hl-parameter hl-option hl-shell"><span class="hl-punctuation hl-definition hl-parameter hl-shell"> -</span>c</span> forever github:ninepointlabs/gunnars-addon</span>
+</span></code></pre>
+<p>On any other system, download <code>GunnarsAddon-v0.1.0.zip</code> from the <a href="https://github.com/ninepointlabs/gunnars-addon/releases/tag/v0.1.0">v0.1.0 release</a>, unzip it into <code>_forever_/Interface/AddOns/</code>, then type <code>/gunnar</code> in game. It’s for WoW Forever only. The source is <a href="https://github.com/ninepointlabs/gunnars-addon">on GitHub</a>. It’s an unofficial fan project, not affiliated with or endorsed by Blizzard. Questions go to help@ninepointlabs.com.</p>
+]]></content:encoded>
+</item>
 <item>
 <title>Comms 0.2: quick lines that fit the moment, and a Combat row</title>
 <link>https://blog.ninepointlabs.com/2026/11/comms-0-2/</link>
@@ -720,35 +752,6 @@
 </span><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> update</span>
 </span></code></pre>
 <p>On Arch or Omarchy you can also grab <code>dogear-0.1.3-1-any.pkg.tar.zst</code> and run <code>sudo pacman -U</code> on it; on any other Linux, the AppImage runs as is. Both are on the <a href="https://github.com/ninepointlabs/dogear/releases/tag/v0.1.3">v0.1.3 release</a>, and the source is <a href="https://github.com/ninepointlabs/dogear">on GitHub</a>. Questions go to help@ninepointlabs.com.</p>
-]]></content:encoded>
-</item>
-<item>
-<title>omaforge 0.2.9: star addons to find them later</title>
-<link>https://blog.ninepointlabs.com/2026/11/omaforge-0-2-9/</link>
-<guid isPermaLink="true">https://blog.ninepointlabs.com/2026/11/omaforge-0-2-9/</guid>
-<pubDate>Wed, 4 Nov 2026 16:29:29 -0600</pubDate>
-<dc:creator>Tim</dc:creator>
-<category>Omaforge</category>
-<category>World of Warcraft</category>
-<category>Gaming</category>
-<category>Omarchy</category>
-<category>Linux</category>
-<description><![CDATA[<p><a href="https://omaforge.ninepointlabs.com/">omaforge</a> is the World of Warcraft addon manager for Linux and Omarchy. Version 0.2.9 lets you star addons, so you can bookmark one you haven’t installed and come back to it later.</p>
-]]></description>
-<content:encoded><![CDATA[<p><a href="https://omaforge.ninepointlabs.com/">omaforge</a> is the World of Warcraft addon manager for Linux and Omarchy. Version 0.2.9 lets you star addons, so you can bookmark one you haven’t installed and come back to it later.</p>
-<h2 id="whats-new">What’s new</h2>
-<p><strong>Star any addon.</strong> Click the ☆ on an addon in Explore, Search or Installed, or in its details view. Stars are saved between sessions, are shared by all your game versions, and stay when you remove the addon. An addon with no known source can’t be starred.</p>
-<p><strong>A new Starred tab.</strong> It sits between Search and Backups and lists everything you’ve starred, with a filter, a sort (Recently starred or Name) and a Not installed toggle. Install adds the addon to the game version selected in the sidebar, and if an addon has no build for that version you get the usual “no stable release” message.</p>
-<p><strong>Shortcut change.</strong> <kbd>Ctrl</kbd>+<kbd>4</kbd> now opens Starred, and Backups moved to <kbd>Ctrl</kbd>+<kbd>5</kbd>.</p>
-<h2 id="get-it">Get it</h2>
-<ul>
-<li><strong>Arch / Omarchy:</strong> <code>sudo pacman -U omaforge-0.2.9-1-any.pkg.tar.zst</code>, then <code>omaforge setup omarchy</code></li>
-<li><strong>Debian 13+ / Ubuntu 26.04+:</strong> <code>sudo apt install ./omaforge_0.2.9-1_all.deb</code></li>
-<li><strong>Fedora:</strong> <code>sudo dnf install ./omaforge-0.2.9-1.noarch.rpm</code></li>
-<li><strong>Any other Linux:</strong> the AppImage, <code>chmod +x omaforge-0.2.9-x86_64.AppImage &amp;&amp; ./omaforge-0.2.9-x86_64.AppImage</code>. Add <code>--install-desktop-entry</code> to put it in your app menu.</li>
-<li><strong>With autonomix-cli:</strong> <code>autonomix-cli add https://github.com/ninepointlabs/omaforge</code></li>
-</ul>
-<p>The packages are on the <a href="https://github.com/ninepointlabs/omaforge/releases/tag/v0.2.9">v0.2.9 release</a>, and the source is <a href="https://github.com/ninepointlabs/omaforge">on GitHub</a>.</p>
 ]]></content:encoded>
 </item>
 </channel>
