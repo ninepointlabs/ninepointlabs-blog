@@ -7,7 +7,50 @@
 <language>en</language>
 <atom:link href="https://blog.ninepointlabs.com/feed.xml" rel="self" type="application/rss+xml"/>
 <generator>folderblog 0.2.11</generator>
-<lastBuildDate>Sun, 6 Dec 2026 16:28:32 -0600</lastBuildDate>
+<lastBuildDate>Mon, 7 Dec 2026 16:26:46 -0600</lastBuildDate>
+<item>
+<title>Parzelle&#39;s Addon 0.2: buffs, conjures, a full bar and refreshments trades</title>
+<link>https://blog.ninepointlabs.com/2026/12/parzelles-addon-0-2/</link>
+<guid isPermaLink="true">https://blog.ninepointlabs.com/2026/12/parzelles-addon-0-2/</guid>
+<pubDate>Mon, 7 Dec 2026 16:26:46 -0600</pubDate>
+<dc:creator>Tim</dc:creator>
+<category>Parzelle&#39;s Addon</category>
+<category>World of Warcraft</category>
+<category>WoW Forever</category>
+<category>Mage</category>
+<category>Addons</category>
+<category>Gaming</category>
+<description><![CDATA[<p><a href="https://parzelles-addon.myazerothlife.com/">Parzelle’s Addon</a>, the free Mage companion for World of Warcraft: Forever, had a big day. Version <strong>0.2.0</strong> came out this afternoon, and four quick follow-ups took it to <strong>0.2.4</strong> after testing in game. The theme is the everyday Mage chores: keeping everyone buffed, keeping your bags stocked, and handing out food and water without fuss.</p>
+]]></description>
+<content:encoded><![CDATA[<p><a href="https://parzelles-addon.myazerothlife.com/">Parzelle’s Addon</a>, the free Mage companion for World of Warcraft: Forever, had a big day. Version <strong>0.2.0</strong> came out this afternoon, and four quick follow-ups took it to <strong>0.2.4</strong> after testing in game. The theme is the everyday Mage chores: keeping everyone buffed, keeping your bags stocked, and handing out food and water without fuss.</p>
+<h2 id="one-button-for-the-next-buff">One button for the next buff</h2>
+<p>The old Arcane Intellect button is now a <strong>Buff</strong> button. One press does the next thing on the list, and the button shows what that is:</p>
+<ul>
+<li><strong>Your own buffs</strong> that are missing or about to run out: your armor (Frost, Ice or Mage Armor, never two at once), Arcane Intellect, and Ice Barrier when you play Frost.</li>
+<li><strong>Your buff food</strong> when Well Fed is missing, and <strong>a weapon oil</strong> on your weapon, out of combat.</li>
+<li><strong>Other players</strong>, out of combat: your group first, then your target, then players with friendly nameplates. They get the rank of Arcane Intellect that lands on their level, and Warriors and Rogues are skipped.</li>
+</ul>
+<p>Shift-click skips something for two minutes, a sound plays when one of your own buffs drops, and the button hides itself when there’s nothing to do. In combat it waits, because the game doesn’t let addons change buttons in a fight, and it catches up the moment combat ends.</p>
+<h2 id="conjure-and-refresh">Conjure and Refresh</h2>
+<p>The <strong>Conjure</strong> button now makes both: left-click for food, right-click for water, Shift+click for a mana gem. Your key or a middle-click still makes whatever you’re shortest on. Its icon is split down the middle, food on the left and water on the right, and each half dims once you’re stocked.</p>
+<p>A new <strong>Refresh</strong> button sits beside it with the same split look, but it uses food and water instead of making them: left-click to eat, right-click to drink, middle-click for both. It picks the best you can use and never touches your buff food.</p>
+<h2 id="supplies-and-the-quick-bar">Supplies and the Quick Bar</h2>
+<p>A new <strong>Supplies</strong> tab in Settings holds the rest:</p>
+<ul>
+<li><strong>Refreshments trade:</strong> right-click a player (their portrait, party or raid frame, or their name in chat) and choose Refreshments trade. The trade window opens and fills itself with that class’s amounts, in the best rank they can use, and you press Trade. Ordinary trades stay empty unless you turn that on.</li>
+<li><strong>Amounts by class</strong>, with sensible defaults (more water for Priests, food only for Warriors and Rogues) that you can change.</li>
+<li><strong>Quick Bar:</strong> one button for each kind of consumable, from health and mana potions to bandages, scrolls, elixirs and weapon oils, showing the best one in your bags with its count. Click to use that exact stack.</li>
+</ul>
+<p>If you used Pocket Buffs or ForeverConsumables alongside it, Parzelle’s Addon now does both jobs for a Mage, so turn those off to avoid two buff buttons and two fills of every trade.</p>
+<h2 id="whats-gone">What’s gone</h2>
+<p>The <strong>Learn the Mage</strong> lessons are removed. The rotation, crowd control and mana notes and the leveling tips are still there, and the rest of the addon works as before. The mage bar is now locked by default; Move bar in Settings, or <code>/parzelle bar move</code>, lets you place it.</p>
+<h2 id="get-it">Get it</h2>
+<p>On Linux, <a href="https://omaforge.ninepointlabs.com/">OmaForge</a> installs it and keeps it updated:</p>
+<pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">omaforge</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> update<span class="hl-variable hl-parameter hl-option hl-shell"><span class="hl-punctuation hl-definition hl-parameter hl-shell"> -</span>c</span> forever</span>
+</span></code></pre>
+<p>New to it? <code>omaforge install -c forever github:ninepointlabs/parzelles-addon</code>. On any other system, download the latest zip from the <a href="https://github.com/ninepointlabs/parzelles-addon/releases">releases page</a>, extract it into <code>_forever_/Interface/AddOns/</code>, and type <code>/reload</code>. The source is <a href="https://github.com/ninepointlabs/parzelles-addon">on GitHub</a>. It’s an unofficial fan project, not affiliated with or endorsed by Blizzard. Questions go to help@ninepointlabs.com.</p>
+]]></content:encoded>
+</item>
 <item>
 <title>Gunnar&#39;s Addon: a supply sergeant for Hunters in WoW Forever</title>
 <link>https://blog.ninepointlabs.com/2026/12/gunnars-addon/</link>
@@ -717,41 +760,6 @@
 </span><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> update</span>
 </span></code></pre>
 <p>The <code>.deb</code>, <code>.rpm</code>, <code>.pkg.tar.zst</code>, AppImage and Flatpak are on the <a href="https://github.com/ninepointlabs/bahai-reader/releases/tag/v0.1.9">v0.1.9 release</a>, and the source is <a href="https://github.com/ninepointlabs/bahai-reader">on GitHub</a>. The bahai.org texts carry “Copyright © Bahá’í International Community” and aren’t covered by the app’s MIT license; <code>DATA-NOTICE.md</code> has the details. This is an independent community app.</p>
-]]></content:encoded>
-</item>
-<item>
-<title>Dogear 0.1.3: EPUB books, marked up like a PDF</title>
-<link>https://blog.ninepointlabs.com/2026/11/dogear-0-1-3/</link>
-<guid isPermaLink="true">https://blog.ninepointlabs.com/2026/11/dogear-0-1-3/</guid>
-<pubDate>Sun, 8 Nov 2026 16:32:57 -0600</pubDate>
-<dc:creator>Tim</dc:creator>
-<category>Dogear</category>
-<category>EPUB</category>
-<category>PDF</category>
-<category>Studying</category>
-<category>Omarchy</category>
-<category>Linux</category>
-<description><![CDATA[<p><a href="https://dogear.ninepointlabs.com/">Dogear</a> is the reader for studying, made for Omarchy. Version <strong>0.1.3</strong> opens EPUB books, so it now reads, highlights and remembers your PDFs and EPUBs.</p>
-]]></description>
-<content:encoded><![CDATA[<p><a href="https://dogear.ninepointlabs.com/">Dogear</a> is the reader for studying, made for Omarchy. Version <strong>0.1.3</strong> opens EPUB books, so it now reads, highlights and remembers your PDFs and EPUBs.</p>
-<h2 id="epub-books">EPUB books</h2>
-<p>Open an <code>.epub</code> the same way as a PDF: from the Open dialog, the command line, by dropping it on the window, or from the library. The first time, Dogear sets the book in pages (6 × 9 in, chapters starting on a new page), which takes a second or two for a long book, and keeps those pages. After that everything works as it does for a PDF: highlights in five colors, notes, bookmarks, answer lines, search, the library and the Markdown export. The Contents panel shows the book’s own table of contents.</p>
-<h2 id="your-marks-belong-to-the-book">Your marks belong to the book</h2>
-<p>The library lists the EPUB, and the EPUB is what Dogear copies into <code>Library/</code>. The laid-out pages live in your library folder, so they sync with your marks and another computer shows the same pages. They’re never laid out again, so your marks stay on the words you marked. Another copy of the same book (same identifier, such as its ISBN) is offered your marks, just as with PDFs.</p>
-<h2 id="good-to-know">Good to know</h2>
-<ul>
-<li>Books get one plain, readable style. Bold, italics, headings, lists, tables and images are kept; the publisher’s styling, links inside the book and most SVG drawings aren’t.</li>
-<li>DRM-protected EPUBs can’t be opened.</li>
-<li>There’s no choice of page size or font yet.</li>
-<li><strong>Fix:</strong> the Arch package now depends on <code>qt6-svg</code>. Without it, Dogear’s icon (and SVG images in books) couldn’t be shown. Most desktops already have it, so few noticed.</li>
-</ul>
-<h2 id="get-it">Get it</h2>
-<pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> add https://github.com/ninepointlabs/dogear</span>
-<span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> install dogear</span>
-<span class="hl-comment hl-line hl-number-sign hl-shell"><span class="hl-punctuation hl-definition hl-comment hl-begin hl-shell">#</span></span><span class="hl-comment hl-line hl-number-sign hl-shell"> or, if you already track it:</span><span class="hl-comment hl-line hl-number-sign hl-shell">
-</span><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> update</span>
-</span></code></pre>
-<p>On Arch or Omarchy you can also grab <code>dogear-0.1.3-1-any.pkg.tar.zst</code> and run <code>sudo pacman -U</code> on it; on any other Linux, the AppImage runs as is. Both are on the <a href="https://github.com/ninepointlabs/dogear/releases/tag/v0.1.3">v0.1.3 release</a>, and the source is <a href="https://github.com/ninepointlabs/dogear">on GitHub</a>. Questions go to help@ninepointlabs.com.</p>
 ]]></content:encoded>
 </item>
 </channel>
