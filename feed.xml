@@ -7,7 +7,40 @@
 <language>en</language>
 <atom:link href="https://blog.ninepointlabs.com/feed.xml" rel="self" type="application/rss+xml"/>
 <generator>folderblog 0.2.11</generator>
-<lastBuildDate>Mon, 7 Dec 2026 16:26:46 -0600</lastBuildDate>
+<lastBuildDate>Wed, 9 Dec 2026 12:04:01 -0600</lastBuildDate>
+<item>
+<title>Moving my helper bots from Grok Bot to Hermes</title>
+<link>https://blog.ninepointlabs.com/2026/12/moving-from-grok-bot-to-hermes/</link>
+<guid isPermaLink="true">https://blog.ninepointlabs.com/2026/12/moving-from-grok-bot-to-hermes/</guid>
+<pubDate>Wed, 9 Dec 2026 12:04:01 -0600</pubDate>
+<dc:creator>Tim</dc:creator>
+<category>Hermes</category>
+<category>AI</category>
+<category>Omarchy</category>
+<category>Speakeasy</category>
+<category>Linux</category>
+<description><![CDATA[<p>For a while now, a small crew of bots has been doing the routine work around Nine Point Labs. One handled my day, one ran My Azeroth Life, one handled social media, and one looked after the sites and the brand. They all lived on Grok Bot.</p>
+]]></description>
+<content:encoded><![CDATA[<p>For a while now, a small crew of bots has been doing the routine work around Nine Point Labs. One handled my day, one ran My Azeroth Life, one handled social media, and one looked after the sites and the brand. They all lived on Grok Bot.</p>
+<p>This week I started moving them to <a href="https://hermes-agent.nousresearch.com/">Hermes Agent</a>, running on my own Omarchy machine at home. I’m partway through, so this post is partly a status report and partly a live test.</p>
+<h2 id="how-the-move-works">How the move works</h2>
+<p>Each old bot wrote down what it does: the schedule, the rules, the accounts, the mistakes it had learned from. Those write-ups became the starting instructions for new Hermes agents. There are four of them now, and each has its own memory, its own skills and its own schedule:</p>
+<ul>
+<li><strong>Tuf</strong>, my everyday admin agent</li>
+<li><strong>Azeroth</strong>, for the My Azeroth Life blog and podcast</li>
+<li><strong>Social Media</strong>, for Bluesky, Fosstodon and X</li>
+<li><strong>Designer</strong>, for the sites, the brand and the SEO checks</li>
+</ul>
+<h2 id="what-stays-the-same">What stays the same</h2>
+<p>The rules did not change. Nothing goes live without my yes. Main X posts need my approval of the exact text. The Chronicle posts and podcast episodes need my approval before they publish. Designer never pushes to main, and it merges only when I say so.</p>
+<h2 id="code-goes-through-speakeasy">Code goes through Speakeasy</h2>
+<p>None of these agents writes code. When something needs coding, the agent writes a brief and hands it to Claude Code through <a href="https://github.com/ninepointlabs/speakeasy">Speakeasy</a>, my own task runner. Claude opens a pull request, I look at it, and I decide. If a task is waiting on me, it shows up in the bar on my desktop.</p>
+<h2 id="what-i-like-so-far">What I like so far</h2>
+<p>Everything the agents do lives in plain files on my own machine: skills, schedules, state, drafts. I can read all of it. I also get to pick a model for each agent, so the cheap work runs on a cheap model. The painted images for My Azeroth Life cost about seven cents each.</p>
+<h2 id="what-isnt-done">What isn’t done</h2>
+<p>Only the daily Chronicle job is switched on at the moment. The rest are being tested one at a time, with me watching. If this post reached you through Bluesky, Fosstodon or X, it went out through the new setup, and that was the test. I’ll write up how the rest of the move goes.</p>
+]]></content:encoded>
+</item>
 <item>
 <title>Parzelle&#39;s Addon 0.2: buffs, conjures, a full bar and refreshments trades</title>
 <link>https://blog.ninepointlabs.com/2026/12/parzelles-addon-0-2/</link>
@@ -724,42 +757,6 @@
 <pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">omaforge</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> install<span class="hl-variable hl-parameter hl-option hl-shell"><span class="hl-punctuation hl-definition hl-parameter hl-shell"> -</span>c</span> forever github:ninepointlabs/parzelles-addon</span>
 </span></code></pre>
 <p>On any other system, download <code>ParzellesAddon-v0.1.0.zip</code> from the <a href="https://github.com/ninepointlabs/parzelles-addon/releases/tag/v0.1.0">v0.1.0 release</a>, extract it into <code>_forever_/Interface/AddOns/</code>, and type <code>/reload</code>. It’s for WoW Forever only; Classic Era and retail won’t load it. The source is <a href="https://github.com/ninepointlabs/parzelles-addon">on GitHub</a>. It’s an unofficial fan project, not affiliated with or endorsed by Blizzard. Questions go to help@ninepointlabs.com.</p>
-]]></content:encoded>
-</item>
-<item>
-<title>Bahá’í Reader 0.1.9: the official bahai.org texts, offline</title>
-<link>https://blog.ninepointlabs.com/2026/11/bahai-reader-0-1-9/</link>
-<guid isPermaLink="true">https://blog.ninepointlabs.com/2026/11/bahai-reader-0-1-9/</guid>
-<pubDate>Mon, 9 Nov 2026 09:27:53 -0600</pubDate>
-<dc:creator>Tim</dc:creator>
-<category>bahai-reader</category>
-<category>Bahá’í</category>
-<category>Linux</category>
-<category>GTK</category>
-<category>Omarchy</category>
-<description><![CDATA[<p><a href="https://bahaireader.org/">Bahá’í Reader</a>, the offline prayer book and Writings reader for Linux, now reads from the source. Version <strong>0.1.9</strong> brings the official texts of the <a href="https://www.bahai.org/library/">Bahá’í Reference Library</a> at bahai.org into the English library, adds two big collections that weren’t in the app before, and makes the window happy at phone-like sizes.</p>
-]]></description>
-<content:encoded><![CDATA[<p><a href="https://bahaireader.org/">Bahá’í Reader</a>, the offline prayer book and Writings reader for Linux, now reads from the source. Version <strong>0.1.9</strong> brings the official texts of the <a href="https://www.bahai.org/library/">Bahá’í Reference Library</a> at bahai.org into the English library, adds two big collections that weren’t in the app before, and makes the window happy at phone-like sizes.</p>
-<h2 id="the-official-text-wherever-bahai-org-has-it">The official text, wherever bahai.org has it</h2>
-<p>The English books and prayers now show bahai.org’s own text wherever bahai.org publishes the same passage. That covers the Hidden Words, Gleanings, Prayers and Meditations, Tablets of Bahá’u’lláh, the Kitáb-i-Íqán, the Kitáb-i-Aqdas, the Epistle to the Son of the Wolf, Some Answered Questions, Days of Remembrance, and 455 of the 472 prayers. bahai.org’s numbering, footnotes, diacritics and italics come along with it.</p>
-<p>A prayer taken from a bahai.org book now names that book in its citation, so <strong>Copy with citation</strong> points to where the text really came from. The Riḍván messages also show the official text now; eight that bahai.org dates differently (Naw-Rúz and other dates) moved to Messages of the Universal House of Justice under their bahai.org dates.</p>
-<p>Your saved passages, collections and reading position keep working. Every passage kept its place, so nothing you saved points at the wrong text.</p>
-<h2 id="new-in-writings">New in Writings</h2>
-<ul>
-<li><strong>515 messages of the Universal House of Justice</strong>, every one bahai.org lists, grouped by decade.</li>
-<li><strong>Seven works of Shoghi Effendi:</strong> The Advent of Divine Justice, Bahá’í Administration, Citadel of Faith, God Passes By, The Promised Day Is Come, The World Order of Bahá’u’lláh and This Decisive Hour, with their footnotes and headings.</li>
-<li><strong>Group by book or by author</strong>, from the list above the search box. By author lists Bahá’u’lláh, ‘Abdu’l‑Bahá, Shoghi Effendi and the Universal House of Justice, then their books.</li>
-</ul>
-<p>All of it is bundled with the app. Bahá’í Reader still doesn’t connect to bahai.org, or anywhere else, to read.</p>
-<h2 id="narrow-windows-and-easier-navigation">Narrow windows and easier navigation</h2>
-<p>Below 700 pixels wide, the contents list and the reading pane take turns instead of squeezing together, and the window can shrink to 320 pixels. Passages now show headings like “Arabic no. 1” or “Paragraph 4”, with your position (“1 of 71”) between Previous and Next. Neither pane can be dragged so small that it disappears.</p>
-<h2 id="get-it">Get it</h2>
-<pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> add https://github.com/ninepointlabs/bahai-reader</span>
-<span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> install bahai-reader</span>
-<span class="hl-comment hl-line hl-number-sign hl-shell"><span class="hl-punctuation hl-definition hl-comment hl-begin hl-shell">#</span></span><span class="hl-comment hl-line hl-number-sign hl-shell"> or, if you already track it:</span><span class="hl-comment hl-line hl-number-sign hl-shell">
-</span><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">autonomix-cli</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> update</span>
-</span></code></pre>
-<p>The <code>.deb</code>, <code>.rpm</code>, <code>.pkg.tar.zst</code>, AppImage and Flatpak are on the <a href="https://github.com/ninepointlabs/bahai-reader/releases/tag/v0.1.9">v0.1.9 release</a>, and the source is <a href="https://github.com/ninepointlabs/bahai-reader">on GitHub</a>. The bahai.org texts carry “Copyright © Bahá’í International Community” and aren’t covered by the app’s MIT license; <code>DATA-NOTICE.md</code> has the details. This is an independent community app.</p>
 ]]></content:encoded>
 </item>
 </channel>
